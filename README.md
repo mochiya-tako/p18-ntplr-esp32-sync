@@ -37,3 +37,7 @@ arduino-cli compile --fqbn esp32:esp32:esp32s3:CDCOnBoot=cdc,USBMode=hwcdc,Flash
 
 - [測定計画](docs/measurement-plan.md)
 - [メーカー資料・先行事例](docs/references.md)
+
+## ライセンス
+
+`firmware/` 配下のATOMS3 Lite向けソースコードは [MITライセンス](firmware/LICENSE) で提供する。
