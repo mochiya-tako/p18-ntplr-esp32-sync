@@ -1,0 +1,6 @@
+sample_id,firmware,mode,source,rx_to_tx_us,tx_phase_us,tx_minus_goal_us,stratum
+1,0.2.1,immediate,external_ntp,271,545005,,2
+2,0.2.1,aligned,external_ntp,361699,294,294,2
+3,0.2.2,aligned,external_ntp,688718,382,382,2
+4,0.2.2,aligned,external_ntp,948716,212,212,2
+5,0.2.2,aligned,external_ntp,180770,508,508,2

@@ -1,0 +1,7 @@
+*.local.h
+__pycache__/
+build/
+.DS_Store
+*.pcap
+*.pcapng
+*.log
